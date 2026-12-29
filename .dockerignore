@@ -1,11 +1,16 @@
 .git
 .gitignore
+.github
 .env*
 __pycache__
 *.py[cod]
 .pytest_cache
 spec
 tasks
+docs
+README.md
+CHANGELOG.md
+LICENSE
 graphify-out
 Dockerfile
 docker-compose.yml

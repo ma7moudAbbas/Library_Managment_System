@@ -1,14 +1,14 @@
 {
-    "name": "Library Managment System",
-    "summary": "Manage books easily",
-    "description": """ 
-         Manage Library
-         ==============
-         Description related to library.
-     """,
+    "name": "Library Management System",
+    "summary": "Manage library books, categories and members",
+    "description": """
+        Library Management System
+        =========================
+        Odoo 20 addon for managing library books, categories, and members.
+    """,
     "author": "Mahmoud Abbas Mohamed",
     "website": "http://www.ma7moudAbbas.com",
-    "category": "Uncategorized",
+    "category": "Services/Library",
     "version": "20.0.1.0.0",
     "license": "LGPL-3",
     "depends": ["base"],
