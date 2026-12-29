@@ -1,0 +1,169 @@
+<?xml version="1.0"?>
+<odoo>
+  <record id="author_pga" model="res.partner">
+    <field name="name">Parth Gajjar</field>
+  </record>
+  <record id="author_af" model="res.partner">
+    <field name="name">Alexandre Fayolle</field>
+  </record>
+  <record id="author_dr" model="res.partner">
+    <field name="name">Daniel Reis</field>
+  </record>
+  <record id="author_hb" model="res.partner">
+    <field name="name">Holger Brunn</field>
+  </record>
+
+  <record id="category_odoo" model="library.book.category">
+    <field name="name">Odoo Development</field>
+    <field name="description">Odoo framework, modules, and business applications.</field>
+  </record>
+  <record id="category_python" model="library.book.category">
+    <field name="name">Python Programming</field>
+    <field name="description">Python language, software design, and automation.</field>
+  </record>
+  <record id="category_accounting" model="library.book.category">
+    <field name="name">Accounting and Finance</field>
+    <field name="description">Accounting workflows and financial management.</field>
+  </record>
+  <record id="category_web" model="library.book.category">
+    <field name="name">Web Development</field>
+    <field name="description">Web technologies, APIs, and user experiences.</field>
+  </record>
+  <record id="category_business" model="library.book.category">
+    <field name="name">Business and ERP</field>
+    <field name="description">ERP implementation and business process improvement.</field>
+  </record>
+
+  <record id="book_cookbook" model="library.book">
+    <field name="name">Odoo Cookbook</field>
+    <field name="short_name">cookbook</field>
+    <field name="date_release">2016-03-01</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_af'), ref('author_dr'), ref('author_hb')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_odoo"/>
+    <field name="pages">420</field>
+    <field name="reader_rating">4.6</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_odoo_module_development" model="library.book">
+    <field name="name">Building Odoo Modules</field>
+    <field name="short_name">odoo-modules</field>
+    <field name="date_release">2022-05-12</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_pga'), ref('author_dr')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_odoo"/>
+    <field name="pages">368</field>
+    <field name="reader_rating">4.3</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_odoo_customization" model="library.book">
+    <field name="name">Customizing Odoo Workflows</field>
+    <field name="short_name">odoo-workflows</field>
+    <field name="date_release">2024-02-20</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_hb')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_odoo"/>
+    <field name="pages">296</field>
+    <field name="reader_rating">4.8</field>
+    <field name="state">draft</field>
+  </record>
+  <record id="book_python_automation" model="library.book">
+    <field name="name">Python Automation for Business</field>
+    <field name="short_name">python-automation</field>
+    <field name="date_release">2021-08-10</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_pga')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_python"/>
+    <field name="pages">512</field>
+    <field name="reader_rating">4.1</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_python_patterns" model="library.book">
+    <field name="name">Practical Python Design Patterns</field>
+    <field name="short_name">python-patterns</field>
+    <field name="date_release">2023-06-15</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_dr'), ref('author_af')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_python"/>
+    <field name="pages">344</field>
+    <field name="reader_rating">4.7</field>
+    <field name="state">lost</field>
+  </record>
+  <record id="book_accounting_odoo" model="library.book">
+    <field name="name">Accounting with Odoo</field>
+    <field name="short_name">odoo-accounting</field>
+    <field name="date_release">2020-11-03</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_pga'), ref('author_hb')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_accounting"/>
+    <field name="pages">280</field>
+    <field name="reader_rating">3.9</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_finance_erp" model="library.book">
+    <field name="name">Financial Controls for ERP Teams</field>
+    <field name="short_name">erp-finance</field>
+    <field name="date_release">2025-01-21</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_af')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_accounting"/>
+    <field name="pages">224</field>
+    <field name="reader_rating">4.0</field>
+    <field name="state">draft</field>
+  </record>
+  <record id="book_web_portals" model="library.book">
+    <field name="name">Building Business Portals with Odoo</field>
+    <field name="short_name">odoo-portals</field>
+    <field name="date_release">2024-09-17</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_dr')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_web"/>
+    <field name="pages">416</field>
+    <field name="reader_rating">4.5</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_api_integration" model="library.book">
+    <field name="name">API Integration for ERP Applications</field>
+    <field name="short_name">erp-api</field>
+    <field name="date_release">2022-12-06</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_hb'), ref('author_pga')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_web"/>
+    <field name="pages">332</field>
+    <field name="reader_rating">4.2</field>
+    <field name="state">available</field>
+  </record>
+  <record id="book_erp_implementation" model="library.book">
+    <field name="name">A Practical Guide to ERP Implementation</field>
+    <field name="short_name">erp-guide</field>
+    <field name="date_release">2019-04-30</field>
+    <field name="author_ids" eval="[(6, 0, [ref('author_af'), ref('author_dr')])]"/>
+    <field name="publisher_id" ref="res_partner_packt"/>
+    <field name="category_id" ref="category_business"/>
+    <field name="pages">192</field>
+    <field name="reader_rating">3.7</field>
+    <field name="state">available</field>
+  </record>
+
+  <!-- Adding record not changed when addon is updated or recreated if the user delete it -->
+  <record id="book_category_all" model="library.book.category" forcecreate="false"> 
+    <field name="name">All books</field> 
+  </record> 
+
+
+  <!-- Test some record to delete it -->
+  <record id="book_category_to_delete1" model="library.book.category"> 
+    <field name="name">Test Category</field> 
+  </record> 
+
+  <record id="book_category_not_delete2" model="library.book.category"> 
+    <field name="name">Test Category 2</field> 
+  </record>
+
+  <!-- Delete Test Category -->
+  <delete model="library.book.category" id="book_category_to_delete1"/>
+
+  <delete model="library.book.category" search="[('name','=','Test Category 2')]" />
+
+  <function model="library.book" name="_update_book_price"/>
+</odoo>

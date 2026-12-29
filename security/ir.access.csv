@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+acl_book_user,Library Book: internal user,library.book,base.group_user,ru,
+acl_book_librarian,Library Book: librarian,library.book,my_library.group_librarian,crud,
+acl_library_member,Library Member: internal user,library.member,base.group_user,crud,
+acl_book_category,Library Book Category: all users read,library.book.category,base.group_everyone,r,
+acl_book_category_librarian,Library Book Category: librarian,library.book.category,my_library.group_librarian,crud,

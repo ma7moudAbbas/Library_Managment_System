@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+  <!--Add company to companies-->
+  <record id="company_packt" model="res.company">
+    <field name="name">Packt publishing</field>
+  </record>
+  
+  <record id="res_partner_packt" model="res.partner">
+    <field name="name">Packt Publishing</field>
+    <field name="city">Birmingham</field>
+    <field name="country_id" ref="base.uk"/>
+  </record>
+
+  
+</odoo>
