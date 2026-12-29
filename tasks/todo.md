@@ -160,3 +160,65 @@ verify logs, HTTP reachable, module installed with demo data in DB.
 ## Checkpoint: Complete
 - [x] Docker run + Odoo 20 port verified end-to-end
 - [x] Commits made per increment
+
+---
+
+# Phase 3: Publish to GitHub (`v0.1.0` preview)
+
+## Task 7: Repo hygiene + docs
+
+**Description:** Fix `.gitignore`/`.dockerignore`, add full `README.md`, `CHANGELOG.md`,
+LGPL-3 `LICENSE`, and README screenshots.
+
+**Acceptance criteria:**
+- [ ] `graphify-out/` ignored; `.env` remains ignored and untracked
+- [ ] README covers overview, screenshots, features, quick start, tests, architecture, Odoo 20 notes, roadmap
+- [ ] `LICENSE` is LGPL-3; `CHANGELOG.md` lists `0.1.0`
+
+**Verification:**
+- [ ] `git check-ignore graphify-out/ .env` passes
+- [ ] `git ls-files` contains no `.env` or generated report files
+
+**Estimated scope:** S
+
+---
+
+## Task 8: GitHub Actions CI
+
+**Description:** Add `.github/workflows/ci.yml` that validates compose config, builds/starts
+the stack, waits for `/web/login` HTTP 200, runs module tests in a throwaway DB, and tears
+down.
+
+**Acceptance criteria:**
+- [ ] Workflow triggers on push/PR to `main` and manual dispatch
+- [ ] Workflow runs the same commands verified locally
+
+**Verification:**
+- [ ] YAML parses; local isolated run of workflow commands succeeds
+- [ ] GitHub Actions run on `main` is green
+
+**Estimated scope:** S
+
+---
+
+## Task 9: Publish `v0.1.0`
+
+**Description:** Point `origin` to SSH remote, commit changes, push `main`, tag `v0.1.0`,
+push tag, verify fresh clone quickstart.
+
+**Acceptance criteria:**
+- [ ] `main` and tag `v0.1.0` visible on GitHub
+- [ ] Fresh clone + `cp .env.example .env && docker compose up -d --build` works
+- [ ] CI green on pushed commit
+
+**Verification:**
+- [ ] `git ls-remote origin` shows `main` and `refs/tags/v0.1.0`
+- [ ] GitHub Actions API reports conclusion `success`
+- [ ] Clean clone smoke test passes locally
+
+**Estimated scope:** S
+
+---
+
+## Checkpoint: Published
+- [ ] Public repo complete, CI green, `v0.1.0` pushed

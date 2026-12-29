@@ -62,3 +62,39 @@ Defaults chosen for unanswered spec questions:
 
 - Loan workflow + loan defaults (deferred to next cycle's `library.loan` task).
 - `ODOO_ADMIN_PASSWD` not set (localhost dev only).
+
+---
+
+# Phase 3: Publish to GitHub (`v0.1.0` preview)
+
+Goal: make the repository presentable and self-verifying so it can be published now, with
+V1 feature work continuing afterwards on short-lived branches.
+
+## Tasks
+
+1. Repo hygiene: fix `.gitignore` (`.env`, `__pycache__`, `graphify-out/`), trim
+   `.dockerignore`, confirm no secrets or generated artifacts are tracked.
+2. Docs: full `README.md` (overview, screenshots, features, quick start, tests, Odoo 20 port
+   notes, roadmap), `CHANGELOG.md`, and LGPL-3 `LICENSE` matching the manifest.
+3. Screenshots: capture books list, book form, and categories list from the running demo
+   stack into `docs/screenshots/`.
+4. CI: `.github/workflows/ci.yml` — compose config check, build + start stack, wait for
+   `/web/login` HTTP 200, run module tests in container, tear down volumes.
+5. Publish: switch `origin` to SSH, push `main`, tag `v0.1.0`, confirm CI run is green, and
+   verify fresh-clone bootstrap (`cp .env.example .env && docker compose up -d --build`).
+
+## Checkpoint: Published
+
+- [ ] Repo has README, LICENSE, CHANGELOG, screenshots, CI workflow
+- [ ] No secrets/generated junk tracked
+- [ ] `main` pushed to GitHub and `v0.1.0` tag pushed
+- [ ] GitHub Actions CI run is green
+- [ ] Fresh clone + Docker quickstart verified locally
+
+## Risks and Mitigations
+
+| Risk | Impact | Mitigation |
+|---|---|---|
+| CI differs from local Docker flow | Med | Use the same compose commands locally in a clean isolated project before pushing |
+| Screenshots contain dev-only state | Low | Capture from demo DB with admin user; no personal data |
+| Accidental secret commit (`.env`) | High | `.gitignore` excludes `.env`; verify `git ls-files` before push |
