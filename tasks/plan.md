@@ -85,11 +85,11 @@ V1 feature work continuing afterwards on short-lived branches.
 
 ## Checkpoint: Published
 
-- [ ] Repo has README, LICENSE, CHANGELOG, screenshots, CI workflow
-- [ ] No secrets/generated junk tracked
-- [ ] `main` pushed to GitHub and `v0.1.0` tag pushed
-- [ ] GitHub Actions CI run is green
-- [ ] Fresh clone + Docker quickstart verified locally
+- [x] Repo has README, LICENSE, CHANGELOG, screenshots, CI workflow
+- [x] No secrets/generated junk tracked
+- [x] `main` pushed to GitHub and `v0.1.0` tag pushed
+- [x] GitHub Actions CI run is green
+- [x] Fresh clone + Docker quickstart verified locally
 
 ## Risks and Mitigations
 

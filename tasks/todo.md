@@ -171,13 +171,13 @@ verify logs, HTTP reachable, module installed with demo data in DB.
 LGPL-3 `LICENSE`, and README screenshots.
 
 **Acceptance criteria:**
-- [ ] `graphify-out/` ignored; `.env` remains ignored and untracked
-- [ ] README covers overview, screenshots, features, quick start, tests, architecture, Odoo 20 notes, roadmap
-- [ ] `LICENSE` is LGPL-3; `CHANGELOG.md` lists `0.1.0`
+- [x] `graphify-out/` ignored; `.env` remains ignored and untracked
+- [x] README covers overview, screenshots, features, quick start, tests, architecture, Odoo 20 notes, roadmap
+- [x] `LICENSE` is LGPL-3; `CHANGELOG.md` lists `0.1.0`
 
 **Verification:**
-- [ ] `git check-ignore graphify-out/ .env` passes
-- [ ] `git ls-files` contains no `.env` or generated report files
+- [x] `git check-ignore graphify-out/ .env` passes
+- [x] `git ls-files` contains no `.env` or generated report files
 
 **Estimated scope:** S
 
@@ -190,12 +190,12 @@ the stack, waits for `/web/login` HTTP 200, runs module tests in a throwaway DB,
 down.
 
 **Acceptance criteria:**
-- [ ] Workflow triggers on push/PR to `main` and manual dispatch
-- [ ] Workflow runs the same commands verified locally
+- [x] Workflow triggers on push/PR to `main` and manual dispatch
+- [x] Workflow runs the same commands verified locally
 
 **Verification:**
-- [ ] YAML parses; local isolated run of workflow commands succeeds
-- [ ] GitHub Actions run on `main` is green
+- [x] YAML parses; local isolated run of workflow commands succeeds
+- [x] GitHub Actions run on `main` is green
 
 **Estimated scope:** S
 
@@ -207,18 +207,18 @@ down.
 push tag, verify fresh clone quickstart.
 
 **Acceptance criteria:**
-- [ ] `main` and tag `v0.1.0` visible on GitHub
-- [ ] Fresh clone + `cp .env.example .env && docker compose up -d --build` works
-- [ ] CI green on pushed commit
+- [x] `main` and tag `v0.1.0` visible on GitHub
+- [x] Fresh clone + `cp .env.example .env && docker compose up -d --build` works
+- [x] CI green on pushed commit
 
 **Verification:**
-- [ ] `git ls-remote origin` shows `main` and `refs/tags/v0.1.0`
-- [ ] GitHub Actions API reports conclusion `success`
-- [ ] Clean clone smoke test passes locally
+- [x] `git ls-remote origin` shows `main` and `refs/tags/v0.1.0`
+- [x] GitHub Actions API reports conclusion `success`
+- [x] Clean clone smoke test passes locally
 
 **Estimated scope:** S
 
 ---
 
 ## Checkpoint: Published
-- [ ] Public repo complete, CI green, `v0.1.0` pushed
+- [x] Public repo complete, CI green, `v0.1.0` pushed
