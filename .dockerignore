@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env*
+__pycache__
+*.py[cod]
+.pytest_cache
+spec
+tasks
+graphify-out
+Dockerfile
+docker-compose.yml
+.dockerignore
